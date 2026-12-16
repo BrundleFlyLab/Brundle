@@ -1,0 +1,21 @@
+[package]
+name = "calk"
+version = "0.2.0"
+edition = "2024"
+
+
+[[bin]]
+name = "Brundle"
+path = "src/main.rs"
+[dependencies]
+eframe = "0.29"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+
+
+[build-dependencies]
+winres = "0.1"
